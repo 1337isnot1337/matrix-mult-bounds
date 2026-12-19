@@ -3,6 +3,7 @@ from collections import Counter
 import importlib.util
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 
 SPEC = importlib.util.spec_from_file_location(
@@ -47,6 +48,13 @@ class TestShardingTests(unittest.TestCase):
         total = sum(RUNNER.select_shard(suite, index, 4)[0].countTestCases()
                     for index in range(4))
         self.assertEqual(total, 1)
+
+    def test_heavy_modules_split_even_when_their_positions_coincide(self):
+        # alpha and delta would both land in the first group by alternating.
+        with patch.object(RUNNER, "MODULE_SECONDS", {"alpha": 60, "delta": 50, "removed": 90}):
+            groups = [RUNNER.select_shard(sample_suite(), i, 2)[1]["selected_modules"]
+                      for i in range(2)]
+        self.assertCountEqual(groups, [["alpha"], ["beta", "delta", "gamma", "omega"]])
 
     def test_invalid_group_bounds_are_rejected(self):
         for index, count in ((0, 0), (-1, 4), (4, 4)):

@@ -8,6 +8,11 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
+# Use 3.10 and 3.14 test times from Actions runs 45002556749, 45382240656,
+# 50239790494 and 50471681048. Normalize each version/run to 1,500 seconds
+# of work, then average each module and round to five seconds. Omit zeros.
+# This affects placement only. Discovery remains the sole source of coverage.
+MODULE_SECONDS = json.loads(Path(__file__).with_name("test_costs.json").read_text())
 
 
 def cases(suite):
@@ -22,8 +27,16 @@ def select_shard(suite, index, count):
     if count < 1 or not 0 <= index < count:
         raise ValueError("shard count must be positive and index must be in range")
     discovered = list(cases(suite))
-    modules = sorted({test.__class__.__module__ for test in discovered})
-    selected_modules = set(modules[index::count])
+    modules = {test.__class__.__module__ for test in discovered}
+    # Place expensive fixtures first. Stable ties give every runner the same
+    # partition, while keeping discovery order within each group.
+    loads = [0] * min(count, len(modules))
+    selected_modules = set()
+    for name in sorted(modules, key=lambda name: (-MODULE_SECONDS.get(name, 1), name)):
+        group = loads.index(min(loads))
+        loads[group] += MODULE_SECONDS.get(name, 1)
+        if group == index:
+            selected_modules.add(name)
     selected = [test for test in discovered
                 if test.__class__.__module__ in selected_modules]
     return unittest.TestSuite(selected), {
