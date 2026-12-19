@@ -8,9 +8,10 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-# Approximate seconds for modules taking >=10 s in Actions run 50239790494,
-# averaged across 3.10 and 3.14 and rounded to five seconds. These hints
-# affect placement only. Discovery remains the sole source of coverage.
+# Use 3.10 and 3.14 test times from Actions runs 45002556749, 45382240656,
+# 50239790494 and 50471681048. Normalize each version/run to 1,500 seconds
+# of work, then average each module and round to five seconds. Omit zeros.
+# This affects placement only. Discovery remains the sole source of coverage.
 MODULE_SECONDS = json.loads(Path(__file__).with_name("test_costs.json").read_text())
 
 
