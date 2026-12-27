@@ -17,7 +17,10 @@ The source packages, tests, result files, and source records are combined in the
 working tree. Shared Markdown sections and JSON records are reconciled explicitly.
 Earlier packages remain available with their stated scope and limitations.
 
-The combined ledger has 619 records. Five additional identifiers distinguish
+The October 23 consolidation collected 619 records. The subsequent merge of
+`5c91093b` added 32 distinct records on quadratic rank and attainment, bringing
+the ledger to 651. The 619 earlier records keep their original evidence and
+review status. Five additional identifiers in that snapshot distinguish
 independent records that previously shared an identifier. The
 [claim decisions](claim_resolution.json) preserve each source record, its evidence
 status, and any identifier or evidence-path change. The two initial historical
@@ -44,9 +47,8 @@ Passing these checks does not change a claim's mathematical review status. Chang
 to main still require the repository's pull request and CI gates.
 
 The [publication record](PUBLICATION.md) links exact revision-scoped test and
-preservation receipts. The current inventory has 1,980 tests across 441 modules.
-All additions are covered by passing focused gates; the full final suite was not
-rerun as one uninterrupted local execution. The manifest covers 176 topic-source
+preservation receipts. The October 23 inventory had 1,980 tests across 441 modules.
+Focused checks covered all additions to that snapshot. The manifest covers 176 topic-source
 snapshots and 142 names, with current main and concurrent integration histories
 recorded separately. Current-head hosted CI remains required.
 
