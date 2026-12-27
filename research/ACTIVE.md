@@ -1,5 +1,191 @@
 # Integrated research coordination
 
+The [all-fields classification package](ai/2026-10-25-char2-all-fields/README.md)
+closes every characteristic-two ground-field form: (K/AS(K))_P, one N
+class and (K/AS(K))_V, without a perfection assumption. The N equations
+force the needed square root into K, while the V section and stabilizers
+have root-free normalizations. Do not repeat the perfect/nonperfect
+classification searches. The next precise lane is compatible three-leg
+tensor maps for the classified spaces. The exact-five finite-field
+consequence is unchanged. All claims remain written and unreviewed;
+exact identities do not certify geometric descent or improve omega.
+Earlier packages retain their source, geometric classification, P-form,
+representative and AS-invariant attribution.
+
+The [complete geometric characteristic-two classification](ai/2026-10-25-char2-attainer-classification/README.md)
+now exhausts the attaining three-spaces over the algebraic closure: exactly
+P, N and V under permitted binary actions and optional transpose. The moving
+eta case outside the evaluation locus is V; the eta evaluation branch is P
+up to transpose; the mixed kernel case is excluded. Do not repeat these
+closed geometric searches. The package above now classifies every ground-field form. Compatible
+tensor maps remain open.
+Keep the written unreviewed proof separate from exact coefficient controls
+and any future independent review. No exponent gain follows.
+
+The [singular-pencil lemma](ai/2026-10-25-char2-singular-pencil/README.md)
+closes the no-common-kernel possibility for characteristic-two singular
+two-sections with polynomial D=T4=0, over every ground field. Do not repeat
+that exclusion search. The complete classification above now handles the
+eta and e0+eta kernel cases; arbitrary ground-field forms remain open. The finite GF2 census
+is supporting evidence only. Pointwise vanishing is too weak, as the explicit
+counterexample shows. The proof is written and unreviewed, with no exponent gain.
+
+The [non-evaluation-kernel three-plane](ai/2026-10-25-quadratic-nonevaluation-three/README.md)
+answers existence outside the evaluation-kernel locus: its singular section
+has right kernel K*(0,1,0) and no common left kernel. It gives a third
+inequivalent universal maximal family. Do not repeat a global exclusion of
+non-evaluation-kernel attainers. The classification above closes these
+geometric cases; classify their ground-field forms next. The pencil lemma above now
+excludes a singular two-section with no common kernel. This construction
+remains written and unreviewed, with no exponent gain.
+
+The [evaluation-kernel classification](ai/2026-10-25-char2-evaluation-kernel/README.md)
+closes the two normalized first-column charts in characteristic two. Over
+the algebraic closure this locus has exactly the two known universal
+orbits. Do not repeat the chart search or the false square-direction
+exclusion. The complete classification above also handles the remaining
+geometric attainers; possible ground-field forms remain open. The construction above establishes existence with a non-evaluation
+kernel; the pencil lemma above excludes sections without a common kernel. This is
+a written unreviewed result, with no exponent gain.
+
+The [second universal maximal three-plane](ai/2026-10-25-quadratic-chain-three/README.md)
+shows that characteristic-two attainers are not exhausted by the earlier
+universal plane. Their intrinsic sections have different common-kernel
+dimensions, (1,0) and (1,1). A square first-column direction is possible;
+do not repeat its falsified exclusion. The finite GF2 chart census is only
+discovery evidence. The classification above exhausts this evaluation-kernel locus geometrically;
+the complete classification above handles the other geometric cases,
+while ground-field forms remain open.
+The result remains written and unreviewed, with no exponent gain.
+
+The [odd-characteristic attainer classification](ai/2026-10-25-quadratic-odd-attainers/README.md)
+now gives a single normal form for every invertible quadratic four-space,
+using permitted changes over the original field. Do not repeat that closed
+classification route or the sharp-dimension search. Precise remaining lanes:
+classify ground-field forms in characteristic two, or construct a
+compatible three-leg tensor map for the explicit odd four-space. The intrinsic
+identities 16D=m^3 and 4(e^2+4A2)=5m^2 are necessary for every odd attainer.
+The proof is written and unreviewed; exact algebra does not establish a tensor
+map or exponent gain.
+
+The [odd-characteristic four-space](ai/2026-10-25-quadratic-odd-sharp-four/README.md)
+now closes the invertible-family dimension question: the maximum is three in
+characteristic two and four otherwise. Its integer kernel and minor -2^18*t^14
+work over every field of characteristic different from two, without adjoining
+roots. Do not repeat a global odd-characteristic cap-three search or the closed
+sharpness question. The classification above closes the odd-characteristic
+attainer question. Next: characteristic-two ground-field forms or
+compatible three-leg tensor maps. The proof remains written and unreviewed; no exponent gain.
+
+The [sharp characteristic-two proof](ai/2026-10-25-quadratic-char2-sharp-three/README.md)
+now gives maximum invertible-family dimension exactly three in
+characteristic two, attained by the universal three-plane. Every
+four-space is excluded, including rank-one middle-section and primitive
+alternating cases. Do not repeat this closed dimension question.
+Next precise questions: ground-field forms or compatible tensor maps.
+The four-space above closes the former three-versus-four gap.
+The proof is written and unreviewed; no exponent gain follows.
+
+The [characteristic-two cap-four
+proof](ai/2026-10-25-quadratic-char2-cap-four/README.md) now completes the
+invertible-family cap four over every field. Its integral linear form and
+singular-four-space cases exclude a five-space in characteristic two. The maximum
+dimension was bounded in [3,4] over every field; the continuation above
+now gives exactly three in characteristic two. The new four-space above settles sharpness outside characteristic
+two. The universal three-plane admits no fourth
+direction. Do not repeat the closed five-space question. Evidence remains written and
+unreviewed, with exact algebraic corroboration and no exponent improvement.
+
+The [universal three-plane](ai/2026-10-25-quadratic-universal-three-plane/README.md)
+provides lower bound three over every field for geometric quadratic rank14 families
+containing an invertible coefficient point. A polynomial source kernel and the
+monomial14-minor -x^6*y^3*z^5 give exact rank14 whenever xyz is nonzero. The
+basepoint minor is a unit; no field extension is needed. This particular three-plane
+has no larger linear extension; do not retry its already excluded fourth directions.
+Dimension-four sharpness outside characteristic two is now supplied above. The earlier
+[characteristic-three continuation](ai/2026-10-25-quadratic-char3-stratum/README.md)
+already completes the odd-characteristic cap four; do not reopen it. Claims remain
+written and unreviewed; no tensor map or exponent gain follows.
+
+The [invertible-stratum
+package](ai/2026-10-25-quadratic-invertible-stratum/README.md) settles the next
+submaximal obstruction: outside characteristics two and three, a geometric rank14
+family containing an invertible coefficient point has dimension at most four. The
+claim remains written and unreviewed. The new construction supplies sharpness of the upper
+bound; the separate continuation closes characteristic two. The odd-characteristic
+integral linear form now supplies the characteristic-three continuation described
+above. No new coordinate-support census or trace-only five/151 exception search is
+needed; the recorded obstructions already settle those routes.
+
+The [quadratic equality package](ai/2026-10-24-quadratic-equality/README.md)
+settles geometric rank14 equality families in dimension six over every field:
+exactly the common-kernel and common-left-kernel spaces. Odd characteristic
+uses a full tangent quadratic; characteristic two uses singular five-spaces
+and explicit extension obstructions. Both proofs remain written and unreviewed.
+Next: submaximal noncompression families, larger blocks, or compatible
+three-leg maps constrained by these maximal families. Do not repeat the
+closed equality question or the uniform Hessian rank>=6/7 route refuted by
+characteristic-three/seven rank-five controls.
+
+The [quadratic determinant package](ai/2026-10-23-quadratic-determinant/README.md)
+now closes the geometric rank14 dimension bound at six over every field. The coefficient-singular factor has cap six; an explicit
+nondegenerate ternary second variation at every invertible zero of the
+other factor excludes a seven-space there. The proof covers nonsemisimple
+matrices and arbitrary odd characteristic. A separate characteristic-two
+argument factors the integer-normalized determinant and reduces a
+hypothetical seven-space to a forbidden extension of a singular six-space.
+Both arguments are written and unreviewed.
+The independent rational certificate transfer remains useful arithmetic
+evidence, but its three-dimensional full-rank family is only a Q-point
+assertion and must not be promoted to geometric full rank.
+
+Next precise questions: submaximal noncompression families, larger blocks
+or compatible three-leg maps. The characteristic-two proof uses the integral
+factor before reduction; the uncleared identity and the curvature proof
+alone do not apply there. Do not repeat the closed dimension question
+or the old binary census. Finite-field pointwise
+vanishing is weaker than a polynomial minor identity.
+
+The [rational quadratic package](ai/2026-10-23-quadratic-rational-attainment/README.md)
+settles the all-size one-block attainment question over Q: the defect
+occurs iff gcd(a+1,210)>1. The proof uses Mazur only for the smooth
+Jacobian, handles nonsplit singular boundaries separately, and supplies
+exact order-five and order-seven witnesses outside the old sign-lift
+negative. Do not rerun that unchanged negative or infer a new exponent.
+Next: study submaximal families or larger blocks,
+or impose compatible three-leg maps. Claim status remains written and
+unreviewed; a torsion classification supplies no tensor target.
+
+The [split/double quadratic package](ai/2026-10-23-quadratic-split-attainment/README.md)
+gives explicit recurrence vectors and the rank-defect criterion for
+(z-x)(z-t*x). It closes four-rank attainment over algebraically closed
+fields at all balanced sizes a>=3. Rectangular clipping hides this defect
+when b differs from a. Other ground fields require their own attainment
+argument; do not repeat the failed sixteen rational sign lifts or infer
+rational attainment from algebraic closure. Submaximal families,
+larger blocks and compatible three-leg maps remain useful next questions.
+Written and
+unreviewed; no target or exponent improvement is supplied.
+
+The [quadratic linear-space package](ai/2026-10-23-quadratic-linear-spaces/README.md)
+closes the dimension question for binary R_(3,3) families avoiding rank15:
+maximum dimension six, with a seven-matrix intersection certificate. The
+geometric rank12 bound is also six over every field. The complete binary
+extremal census is finite evidence, with an explicit F4 rank escape for
+an exceptional rank14 family. Do not infer geometric bounded rank from
+binary point checks. The maximal classification above is now available for compatible three-leg maps.
+The block-subspace bounds are written and unreviewed; no target follows.
+
+The [quadratic torsion package](ai/2026-10-23-quadratic-torsion/README.md)
+settles balanced quadratic-in-z rank attainment over F2 for every a>=3:
+the one-unit defect occurs iff gcd(a+1,30)>1. Its all-field criterion
+uses the specific line bundle O_C(1,-1) and includes singular boundaries.
+Do not repeat the unchanged a6/a10 negative census or infer another
+field's order bound from this binary result. Next: constrain linear
+families using the torsion condition, determine attainment over other
+fields, or impose compatible three-leg maps. One-slice classification
+supplies no matrix target. Both new claims remain written and unreviewed.
+
 The [general quadratic kernel package](ai/2026-10-23-quadratic-kernel-indices/proof.md)
 determines individual slice ranks through two polynomial-kernel indices,
 whose sum is aD and whose first nonzero-kernel degree is computable by a

@@ -1,5 +1,277 @@
 # Attribution and provenance
 
+The `2026-10-25-char2-all-fields` package is owner-directed Codex work.
+It supplies the N forced-root argument, root-free left-factor V normalization,
+whole-family stabilizer generators and arbitrary-field exhaustion. Earlier
+packages retain source, integral-form, geometric and P classification,
+representative, extension-chart, primitive-conic and scalar AS attribution.
+The exact source/discovery pins preserve the earlier sufficient perfection
+hypothesis and the unpublished continuation. All prior claims remain valid
+within their stated scopes. The new claim is written and unreviewed; direct
+author audit and polynomial checks are not independent review or a formal
+certification of descent. No new finite census, tensor map, historical
+priority or exponent improvement is asserted.
+
+The `2026-10-25-char2-perfect-classification` package is owner-directed Codex
+work. It supplies root-free P normalization over arbitrary characteristic-two
+fields, the middle-column rank-transfer argument, complete P chart and AS
+shift, perfect-field N descent, and full perfect-field exhaustion. Earlier
+packages retain source, integral-form, geometric classification, representative,
+scalar AS identity, V classification and finite-count attribution. Exact
+source/discovery pins preserve the incorrect k substitution and its corrected
+coefficient. The new report checks polynomial identities, not a new finite
+attainer census or computer-certified descent. Both claims remain written
+and unreviewed; self-audit, CI and merging are not independent review.
+Nonperfect N/V forms, formalization, tensor maps, historical priority and
+exponent improvements are not claimed. Earlier scope statements below
+describe those packages individually; the new claims supply the stated extension.
+
+The `2026-10-25-char2-ground-field-forms` package is owner-directed Codex
+work. It supplies perfect-field descent of the moving section, its
+Artin-Schreier classification and direct scalar identity, finite determinant
+counts, and an explicit separable P twist. Earlier packages retain the source,
+integral lemma, geometric classification, extension formulas, stabilizer and
+representative attribution. The exact source and frozen discovery pins retain
+the earlier geometric/ground-field boundary. The finite controls cover only
+GF2/GF4/GF8 and five displayed GF2 witnesses. Direct self-audit and computation
+are not independent review or formalization. No exhaustion of P-forms, complete
+GF2 classification, nonperfect-field classification, historical priority or
+exponent improvement is claimed.
+
+The `2026-10-25-char2-attainer-classification` package is owner-directed
+Codex work. It supplies the remaining geometric eta and mixed-kernel case
+proofs, primitive quadratic parametrization, linear syzygies, permitted
+stabilizer with its scalar normalization, and a GF2 ground-field boundary.
+Eight earlier packages retain the source, integral-form, pencil-lemma,
+evaluation-classification and representative attribution. Source and discovery
+pins preserve the fixed-eta P-transpose correction and two finite orbit-search
+bugs; no discarded search result is a proof premise. Exact polynomial controls
+and same-session proof auditing are not independent review or formalization.
+The claim is geometric over the algebraic closure; arbitrary ground-field
+forms, compatible tensor maps, historical priority and exponent improvement
+are not claimed.
+
+The `2026-10-25-char2-singular-pencil` package is owner-directed Codex
+work. It supplies the primitive-adjugate degree argument, ground-field
+Plucker refinement, section-kernel consequence, complete GF2 pencil census
+and explicit counterexample to pointwise vanishing. Earlier packages retain
+quartic, adjugate, integral-form and orbit attribution. The discovery's
+algebraic-closure assumption is removed by a coefficient proof, with exact
+source/discovery pins preserved. Same-session auditing and finite evidence
+are not independent review or formalization. No full attainer classification,
+historical priority or exponent improvement is claimed.
+
+The `2026-10-25-quadratic-nonevaluation-three` package is owner-directed
+Codex work. It supplies a third universal family, integer left/right source
+kernels, a unit-coefficient minor and a conic-type distinction. Prior packages
+retain source, invariant, cap and classification credit. Structural symbolic
+equality initially failed before residual expansion; the corrected checks
+and discovery records are pinned. Separate same-session auditing is not
+independent review or formalization. No complete attainer classification,
+historical priority, compatible tensor map or exponent gain is claimed.
+
+The `2026-10-25-char2-evaluation-kernel` package is owner-directed Codex
+work. It exhausts both normalized first-column charts and supplies explicit
+binary shears to the previously published representatives. Prior packages
+retain integral-form, source-action, sharp-cap and representative credit.
+An omitted mixed term in the first square-chart exclusion was caught;
+both resulting branches are now proved and regression checked. The row
+reversal is explicitly verified as a permitted binary action. Exact source
+and discovery pins preserve the corrections. Same-session auditing and
+polynomial checks are not independent review or geometric formalization.
+No arbitrary ground-field descent, full characteristic-two classification,
+historical priority or exponent improvement is claimed.
+
+The `2026-10-25-quadratic-chain-three` package is owner-directed Codex
+work. A finite GF2 census in two normalized evaluation-kernel charts found
+a second witness and falsified a tentative square-direction exclusion.
+Integer certificates then established the witness over every field.
+The new contribution is the family, kernel/minor, section-kernel distinction
+and inclusion-maximality consequence. Prior packages retain literal-source,
+invariant, sharp-cap and odd-attainer classification credit. Exact source
+and discovery hashes, including the finite scope, are recorded. A separate
+same-session reconstruction is not independent review or formalization.
+No complete characteristic-two classification, historical priority or
+exponent improvement is claimed.
+
+The `2026-10-25-quadratic-odd-attainers` package is owner-directed Codex
+work. It supplies the signed singular-three-space lemma, all section and
+compression exclusions, ground-field descent and triangular normalization.
+The determinant package retains the literal source and invariant credit;
+the sharp-four package retains the converse and exact-rank certificate.
+The characteristic-two proof supplied case-organization precedent, not an
+imported odd-characteristic lemma. Source and discovery hashes preserve
+the corrected mixed-compression quartic and normalization-orientation errors.
+Seven focused regression controls and separate same-session audits support
+the algebra; the geometric exhaustion and descent remain written proofs.
+No independent review, formalization, historical priority or exponent gain.
+
+The `2026-10-25-quadratic-odd-sharp-four` package is owner-directed Codex
+work. It supplies the integral four-space, polynomial source kernel and uniform
+power-of-two 14-minor, with a small-block hand derivation. The prior packages retain
+source-convention, invariant and upper-bound credit. Exact dependency/discovery
+pins and a separate same-session audit are preserved. A failed mixed-compression
+T4 assertion was corrected in scratch and is not a premise of the result.
+Same-session computation is not independent review; no historical priority,
+formalization, complete attainer classification or exponent improvement is claimed.
+
+The `2026-10-25-quadratic-char2-sharp-three` package is owner-directed
+Codex work. It derives a singular-three-space classification, an adjugate
+conic factorization and extension obstructions for every kernel orbit and
+compression case. The cap-four package retains the integral-form and
+binary-action credit; the universal three-plane retains sharpness credit.
+The discovery identified a rank-one three-section gap and closed it with
+a separate argument before publication. Exact source/discovery hashes,
+regression controls, and a separate same-session audit are retained.
+These do not establish independent mathematical review, formalization,
+historical priority, or an exponent improvement.
+
+The `2026-10-25-quadratic-char2-cap-four` package is owner-directed Codex
+work. It publishes the integral-linear-form and singular-four-space
+prerequisites and excludes all three characteristic-two kernel orbits and
+remaining compression cases. The determinant/equality packages retain
+credit for integer invariants and permitted binary actions. Exact source
+and scratch pins are recorded. Same-session algebra auditing checked the
+classification and normalization; this is not independent review. Exact
+replay corrected a cubic Taylor coefficient before publication and a
+mutation test rejects the original formula. Polynomial controls do not
+computationally certify the geometric classification. No sharpness witness,
+historical-priority claim, formalization, or exponent improvement is made.
+
+The `2026-10-25-quadratic-universal-three-plane` package is owner-directed
+Codex work. A finite characteristic-two discovery pilot led to a universal
+three-dimensional construction. The separate same-session audit corrected
+an omitted2ai term in the initial integer invariant calculation before
+publication. A direct polynomial source kernel and a symbolic monomial
+minor now certify the family over every field. The report exports a unit
+integer minor; independent pair-indexed reconstruction and mutation checks
+corroborate it. First/second-order polynomial conditions exclude extensions
+of this particular three-plane; a dropped off-diagonal differential term was
+corrected before publication and is covered by a mutation check.
+The determinant package retains credit for source conventions
+and invariants; cap/equality packages retain credit for the upper bounds.
+Exact dependency and discovery hashes are pinned. These are written proofs
+and exact certificates, not independent mathematical review, formalization,
+historical-priority claims or exponent improvements.
+
+The `2026-10-25-quadratic-char3-stratum` package is owner-directed Codex
+work. It retains the exact source pins for the full tangent form, residual
+normalization and integral linear form. The new characteristic-three
+argument uses the tangent radical to force NQ² into a putative five-space,
+then its cubic line coefficient forces a constant ratio. A separate
+same-session algebra audit found no remaining gap. The explicit two-plane
+was derived from a skew-matrix normal form; exact replay supplied a single
+integer14-minor equal to16, replacing reliance on the earlier Smith-form
+calculation. The scratch notes and original receipts are pinned. These are
+local written proofs and exact corroboration, not independent review,
+formalization, historical-priority claims or exponent improvements.
+
+The `2026-10-25-quadratic-invertible-stratum` package is owner-directed
+Codex work. It retains the determinant and equality packages' exact source
+pins for normalization, the residual factor and the full tangent quadratic.
+The new argument makes the critical Gram ratio constant, applies unique
+factorization, and places a determinant-gradient direction inside a putative
+five-space. Its second determinant coefficient closes the trace-only
+characteristic-five/151 candidates; characteristic seven is handled before
+division. The October24 unpublished derivation and scalar checks are pinned
+as discovery inputs. A separate same-session algebra audit found no gap;
+this is not independent mathematical review. No sharpness witness, new
+external theorem, formalization or exponent improvement is claimed.
+
+The `2026-10-24-quadratic-equality` package is owner-directed Codex work.
+It retains the exact proof and source pins from the determinant package for
+the invariant factorization, normalization and invertible-point identities.
+It derives the full tangent quadratic, handles its exceptional characteristics,
+re-proves the singular six-space lemma and supplies ground-field descent.
+The October 23 scratch and its five finite controls are credited by hash;
+they are retained evidence, not new discovery cases. A separate same-session
+algebra audit checked the argument and requested the displayed differential
+and the complete singular-space lemma. This is not independent review.
+The characteristic-two continuation is a new same-session derivation of the
+singular five-space classification and its affine-extension exclusions.
+The audit corrected a missing adfi term before publication; the correction
+and exact mutation test are preserved. Five polynomial source determinants
+were checked directly in characteristic two. No new external theorem,
+formalization or exponent improvement is claimed.
+
+The `2026-10-23-quadratic-determinant` package is owner-directed OpenAI
+Codex work. It retains the literal crossed-source attribution and derives
+its invariant factorization through the binary-quadratic orthogonal action,
+generic diagonalization and an exact Edwards-family determinant. The
+normal-form proof is written locally; the compatible classical orthogonal
+group identification is credited to Conrad/Lichtenstein, Linear Algebraic
+Groups I, February8,2020, ExampleA.5.2, with an exact primary PDF pin.
+The dimension-six result for singular three-by-three coefficient spaces
+is a local rederivation of a classical bounded-rank fact, with no priority
+claim. A local adjugate and second-variation argument closes the other
+factor in every odd characteristic, without a semisimplicity assumption.
+A separate characteristic-two proof uses an integral invariant factor,
+a local rederivation of the classical singular-six-space equality cases,
+and an explicit source determinant. These are written, unreviewed proofs,
+not historical-priority assertions.
+A separate rational
+argument lifts the exact binary certificate from the merged linear-space
+package using denominator clearing and parity; that earlier certificate
+retains its original credit. This proves the rational cap, without
+claiming that its full-rank witness family survives arbitrary extensions.
+Exact arithmetic
+and same-session auditing do not establish independent review,
+formalization, or an improved matrix-multiplication exponent.
+
+The `2026-10-23-quadratic-rational-attainment` package is owner-directed
+OpenAI Codex work. It credits the merged kernel-index, dichotomy and
+line-bundle torsion packages. Mazur retains credit for the rational
+elliptic-curve torsion theorem (1977, Chapter III, Theorem5.1); Milne's
+Jacobian Varieties (June12,2021), Theorem1.1, Remark1.5 and Proposition2.1,
+supply the Jacobian and the injection of actual degree-zero line bundles,
+without a rational-point assumption. Exact primary PDF hashes and local
+prerequisites are pinned in sources.json. The local contributions are the
+singular descent argument, explicit rational order-five and order-seven
+recurrence certificates, and their combination into the all-size rational
+rank criterion. Discovery used elliptic-curve translation as a search aid;
+acceptance checks the displayed coefficient identities directly and does
+not import a Tate-normal-form assertion. No independent review,
+formalization, historical-priority claim or exponent improvement follows.
+
+The `2026-10-23-quadratic-split-attainment` package is owner-directed
+OpenAI Codex work. The merged quadratic kernel-index and dichotomy
+packages retain credit for the rank formula and four-value containment;
+the torsion package retains its geometric interpretation and binary-field
+classification. The local additions solve the split and doubled recurrences
+explicitly, including every endpoint, determine their rectangular ranks,
+and give all-size attainment over algebraically closed fields. The finite
+controls are corroboration, not a substitute for the arbitrary-size proof.
+Same-session proof checks and exact arithmetic do not establish independent
+mathematical review, formalization, historical priority or an exponent gain.
+
+The `2026-10-23-quadratic-linear-spaces` package is owner-directed OpenAI
+Codex work. It credits the merged quadratic kernel-index and dichotomy
+package for individual block ranks and the fixed-root characterization.
+The local additions are the seven-point binary full-rank certificate,
+the geometric factor-incidence dimension bound, the complete finite
+extremal-space census, and an explicit scalar-extension counterexample.
+Standard projective-image and dimension facts retain their cited Stacks
+Project attribution. Literal matrices are rebuilt in a separate small
+verifier; finite enumeration and same-session proof audits are not
+independent mathematical review, formalization or historical priority.
+No full cyclic-source space classification, target maps or exponent
+improvement is claimed.
+
+The `2026-10-23-quadratic-torsion` package is owner-directed OpenAI Codex
+work. It credits the merged quadratic kernel-index and dichotomy package
+for the exact source formula and four-value containment. The Stacks
+Project retains credit for projective cohomology, Kunneth, flat base
+change, degree theory, Riemann--Roch and the normalization/thickening
+Picard sequences; eight inspected primary HTML snapshots and four local
+dependencies are hashed in the package's sources.json. The local additions
+are the explicit Cech coefficient identification, the boundary-complete
+section criterion, and the all-size F2 attainment argument with three
+exact prime-order witnesses. The verifier reuses pinned literal matrix
+constructors but computes binary ranks with a separate packed-row
+implementation. Same-session proof audits and finite checks do not
+constitute independent mathematical review, formalization, historical
+priority or a matrix-multiplication exponent improvement.
+
 The `2026-10-23-quadratic-kernel-indices` package is owner-directed OpenAI
 Codex work. The literal crossed source and its general kernel-bundle rank
 identity retain their prior repository credit. Grothendieck splitting is
