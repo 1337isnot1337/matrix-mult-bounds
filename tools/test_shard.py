@@ -11,6 +11,10 @@ ROOT = Path(__file__).resolve().parents[1]
 # Use 3.10 and 3.14 test times from Actions runs 45002556749, 45382240656,
 # 50239790494 and 50471681048. Normalize each version/run to 1,500 seconds
 # of work, then average each module and round to five seconds. Omit zeros.
+# Run 52037744874 adds six previously unweighted modules. For each Python
+# version, scale measured times by the ratio of total existing weights to
+# their measured time. Average the two estimates, round to five seconds and
+# keep weights of at least 40. All 75 previous weights remain unchanged.
 # This affects placement only. Discovery remains the sole source of coverage.
 MODULE_SECONDS = json.loads(Path(__file__).with_name("test_costs.json").read_text())
 
