@@ -34,6 +34,8 @@ The replay writes to `results/local/`, which Git ignores. Python optimization di
 
 Change maintained dependencies in `requirements.txt`. Preserve dependency files inside archived research. If a dependency update fails reproduction, investigate compatibility before merging.
 
+The conic second jets and asymmetric boundary experiments pin the verification environment and tests from commit `801b63c40b1a381eb065c9740692ded495a1b488`. Their original files are preserved under `tests/fixtures/pins-801b63c/`. Keep these copies and the research manifests unchanged. When reviewing a dependency update, verify the supported Python versions and update `LIVE_REQUIREMENTS_SHA256` in `tests/archive_dependencies.py` to match the reviewed root file. Both tests check the archived hashes and the maintained file.
+
 ## Branch and merge workflow
 
 1. Create a branch from the current `main`, or create a branch in your fork.
