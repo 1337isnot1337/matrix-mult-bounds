@@ -1,13 +1,17 @@
 """Universal source replay and negative controls for conic two-jet compatibility."""
 import copy
 import gzip
-import hashlib
 import importlib.util
 from itertools import product
 import json
 from pathlib import Path
 import unittest
 import sympy as sp
+
+if __package__:
+    from .archive_dependencies import check_dependency_pins
+else:
+    from archive_dependencies import check_dependency_pins
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE = ROOT/'research/ai/2026-10-21-conic-second-jets'
@@ -48,8 +52,7 @@ class ConicSecondJetTests(unittest.TestCase):
 
     def test_complete_reconstruction_and_dependency_pins(self):
         self.assertEqual(self.actual,self.frozen)
-        for entry in json.loads((PACKAGE/'sources.json').read_text())['local_dependencies']:
-            self.assertEqual(hashlib.sha256((ROOT/entry['path']).read_bytes()).hexdigest(),entry['sha256'])
+        check_dependency_pins(self, PACKAGE, __file__)
         e = v.m.E
         self.assertEqual(e.TERMS,[(e.index(i,s,6-p-q),e.index(p,j,6-r-s),e.index(r,q,6-i-j))
             for i,j,p,q,r,s in product(range(4),repeat=6)])

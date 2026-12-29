@@ -11,6 +11,11 @@ import sympy as sp
 from sympy.polys.domains import GF
 from sympy.polys.matrices import DomainMatrix
 
+if __package__:
+    from .archive_dependencies import check_dependency_pins
+else:
+    from archive_dependencies import check_dependency_pins
+
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE = ROOT/'research/ai/2026-10-23-asymmetric-boundary'
 spec = importlib.util.spec_from_file_location('asymmetric_boundary', PACKAGE/'verify.py')
@@ -82,8 +87,7 @@ class AsymmetricBoundaryTests(unittest.TestCase):
 
     def test_complete_rebuild_and_dependency_pins(self):
         self.assertEqual(self.actual, self.frozen)
-        for entry in json.loads((PACKAGE/'sources.json').read_text())['local_dependencies']:
-            self.assertEqual(hashlib.sha256((ROOT/entry['path']).read_bytes()).hexdigest(), entry['sha256'])
+        check_dependency_pins(self, PACKAGE, __file__)
         # Python 3.11/3.12 can use zlib's OS byte, while 3.13+ writes 255.
         # The saved artifact is pinned separately; compare the portable payload.
         raw = gzip.decompress(self.payload)
